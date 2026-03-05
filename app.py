@@ -6,3 +6,9 @@ app = FastAPI()
 def read_root():
     return {"Hello": "World"}
 
+@app.post("/items/")
+def create_item(name: str, price: float):
+    return {"name": name, "price": price}
+
+
+
